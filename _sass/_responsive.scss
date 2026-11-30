@@ -1,41 +1,209 @@
+/* Medium / Tablet devices (tablets, 768px to 991px) */
+@media (max-width: 991px) {
+  body {
+    padding: 16px;
+  }
+
+  .wrapper {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .sidebar-wrapper {
+    grid-column: span 4;
+
+    .profile-container {
+      padding: 24px 18px;
+    }
+
+    .name {
+      font-size: 26px;
+    }
+
+    .tagline {
+      font-size: 14px;
+    }
+
+    .avatar {
+      max-width: 100px;
+    }
+
+    .container-block {
+      padding: 22px 18px;
+    }
+  }
+
+  .main-wrapper {
+    grid-column: span 8;
+    padding: 32px 28px;
+  }
+}
+
 /* Extra small devices (phones, less than 768px) */
 @media (max-width: 767px) {
   body {
     padding: 0;
   }
 
-  .sidebar-wrapper {
-    position: static;
-    width: inherit;
+  .page-actions {
+    max-width: none;
+    margin: 0;
+    padding: 10px 16px;
+    background: darken($theme-color, 10%);
+    justify-content: flex-end;
+    gap: 8px;
+  }
+
+  .print-button,
+  .pdf-button {
+    min-height: 40px;
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: none;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.24);
+      transform: none;
+      box-shadow: none;
+    }
   }
 
   .wrapper {
     display: block;
     border-radius: 0;
+    box-shadow: none;
+  }
+
+  .sidebar-wrapper {
+    position: static;
+    width: auto;
+
+    .profile-container {
+      padding: 24px 20px;
+    }
+
+    .avatar {
+      max-width: 96px;
+      margin-bottom: 14px;
+    }
+
+    .name {
+      font-size: 26px;
+      margin-bottom: 6px;
+    }
+
+    .tagline {
+      font-size: 15px;
+    }
+
+    .container-block {
+      padding: 18px 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .container-block-title {
+      margin-bottom: 12px;
+    }
+
+    .contact-list {
+      li {
+        margin-bottom: 4px;
+        align-items: center;
+      }
+
+      a {
+        display: inline-block;
+        padding: 6px 0;
+      }
+    }
+
+    .languages-list,
+    .interests-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+
+      li {
+        margin-bottom: 0;
+      }
+    }
   }
 
   .main-wrapper {
-    padding: 30px;
+    padding: 24px 20px;
+
+    .section {
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+    }
+
+    .experiences-section,
+    .educations-section,
+    .projects-section {
+      .item {
+        padding-left: 18px;
+        padding-bottom: 22px;
+      }
+    }
+
+    .upper-row,
+    .second-upper-row {
+      flex-wrap: wrap;
+      gap: 4px 10px;
+      margin-bottom: 4px;
+    }
+
+    .certifications-section {
+      .item {
+        margin-bottom: 6px;
+      }
+
+      .cert-title a {
+        display: inline-block;
+        padding: 6px 0;
+      }
+    }
   }
 
-  .main-wrapper .upper-row {
-    flex-wrap: wrap;
-    gap: 4px 12px;
-    margin-bottom: 4px;
+  .skill-groups {
+    gap: 18px;
+  }
+
+  .footer {
+    padding: 20px 16px;
   }
 }
-/* Small devices (tablets, 768px and up) */
-@media (min-width: 768px) {
-}
 
-/* Medium devices (desktops, 992px and up) */
-@media (min-width: 992px) {
-}
+/* Very small phones (less than 480px) */
+@media (max-width: 480px) {
+  .sidebar-wrapper {
+    .profile-container {
+      padding: 20px 16px;
+    }
 
-/* Large devices (large desktops, 1200px and up) */
-@media (min-width: 1200px) {
-}
+    .name {
+      font-size: 24px;
+    }
 
-/* Ex-Large devices (large desktops, 1200px and up) */
-@media (min-width: 1400px) {
+    .container-block {
+      padding: 16px;
+    }
+  }
+
+  .main-wrapper {
+    padding: 20px 16px;
+
+    .experiences-section,
+    .educations-section,
+    .projects-section {
+      .item {
+        padding-left: 16px;
+      }
+    }
+  }
 }

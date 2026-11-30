@@ -9,13 +9,15 @@
 {% include head.html %}
 
 <body>
-  <button onclick="print()" class="print-button d-print-none">
-    <i class="fas fa-file-pdf"></i>Print
-  </button>
+  <div class="page-actions d-print-none">
+    <button onclick="print()" class="print-button">
+      <i class="fas fa-print"></i>Print
+    </button>
 
-  <button onclick="generatePDF()" class="pdf-button d-print-none" id="pdfButton">
-    <i class="fas fa-file-pdf"></i>PDF
-  </button>
+    <button onclick="generatePDF()" class="pdf-button" id="pdfButton">
+      <i class="fas fa-file-pdf"></i>PDF
+    </button>
+  </div>
 
   <div class="wrapper">
     {% include sidebar.html %}
